@@ -145,7 +145,7 @@ void handleHold () {
   playerScores[currentPlayer] += turnTotal;
   turnTotal = 0;
 
-  if (playerScores[currentPlayer] >= 10) {
+  if (playerScores[currentPlayer] >= 100) {
       lcd.clear();
       lcd.setCursor(0, 0);
       lcd.print("Player ");
